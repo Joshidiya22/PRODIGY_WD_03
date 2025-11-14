@@ -1,0 +1,60 @@
+.cell{
+    width:75px;
+    height:75px;
+    border: 2px solid;
+    box-shadow: 0 0 0 2px;
+    line-height: 75px;
+    font-size: 50px;
+    cursor: pointer;
+}
+#gameContainer{
+    font-family: "Permanent Marker", cursive;
+    text-align: center;
+
+}
+
+.cellContainer{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 225px;
+    margin: auto;
+}
+
+body {
+  background: #f7f9fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#statusText {
+  font-size: 2.1rem;
+  color: #000000;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+.btnGroup {
+  margin-top: 10px;
+}
+
+#restartBtn {
+  text-align: center;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 15px 23px;
+  border-radius: 6px;
+  font-size: 2.3rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#restartBtn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+#restartBtn:active {
+  transform: scale(0.98);
+}
